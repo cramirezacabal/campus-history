@@ -3,7 +3,7 @@
 title: Lobo Louie, the Face of UNM
 author: Christian Ramirez-Acabal
 category: Traditions                  # change to a category from the student guide
-header-image: sample-archive-photo.jpg   # the filename of your own image
+header-image: lobo louie.jpg   # the filename of your own image
 header-caption: New Mexico Lobos Official Athletics Website
 
 # Fill these in later, once your research is under way.
